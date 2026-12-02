@@ -1,0 +1,6 @@
+{
+  "name": "Meridian EMS",
+  "description": "Enterprise Employee Management System with role-based access control, attendance tracking, leave workflows, payroll processing, and PDF/Excel reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
